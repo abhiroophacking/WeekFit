@@ -1,0 +1,9 @@
+{
+  "name": "WeekFit — Training, on your terms",
+  "short_name": "WeekFit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b100e",
+  "theme_color": "#0b100e",
+  "description": "A personal training calendar, routine builder, and progress dashboard."
+}
